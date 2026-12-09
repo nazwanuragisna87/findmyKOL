@@ -1,0 +1,6 @@
+{
+  "name": "FindMyKOL",
+  "description": "Your KOL, Your Call. Global Influencer Marketing Discovery, Credibility Check, Sentiment Analysis, KOL Matching & Campaign Monitoring Platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
